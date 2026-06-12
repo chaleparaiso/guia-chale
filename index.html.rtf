@@ -1,0 +1,324 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2709
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE html>\
+<html lang="pt-BR">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>Guia Digital - Chal\'e9 Para\'edso</title>\
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">\
+    <style>\
+        :root \{\
+            --primary: #8c6242;\
+            --primary-light: #f5ebe6;\
+            --dark: #2c2520;\
+            --text: #594e46;\
+            --bg: #faf7f5;\
+            --accent: #d9745b;\
+            --white: #ffffff;\
+        \}\
+\
+        * \{\
+            box-sizing: border-box;\
+            margin: 0;\
+            padding: 0;\
+        \}\
+\
+        body \{\
+            font-family: 'Plus Jakarta Sans', sans-serif;\
+            background-color: var(--bg);\
+            color: var(--text);\
+            line-height: 1.6;\
+            padding: 0;\
+            margin: 0;\
+        \}\
+\
+        /* Container de visualiza\'e7\'e3o mobile centralizado (estilo app premium) */\
+        .phone-wrapper \{\
+            max-width: 480px;\
+            margin: 0 auto;\
+            background-color: var(--white);\
+            min-height: 100vh;\
+            box-shadow: 0 0 30px rgba(0,0,0,0.05);\
+            position: relative;\
+            padding-bottom: 60px;\
+        \}\
+\
+        /* Cover/Hero com degrad\'ea e texto */\
+        .hero \{\
+            position: relative;\
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.6)), url('foto-capa.jpg') center/cover no-repeat;\
+            height: 260px;\
+            display: flex;\
+            flex-direction: column;\
+            justify-content: flex-end;\
+            padding: 24px;\
+            color: var(--white);\
+        \}\
+\
+        .hero h1 \{\
+            font-size: 26px;\
+            font-weight: 700;\
+            letter-spacing: -0.5px;\
+            margin-bottom: 4px;\
+        \}\
+\
+        .hero p \{\
+            font-size: 14px;\
+            color: rgba(255,255,255,0.9);\
+            font-weight: 300;\
+        \}\
+\
+        .content \{\
+            padding: 24px;\
+        \}\
+\
+        .welcome-text \{\
+            font-size: 15px;\
+            color: var(--text);\
+            text-align: center;\
+            margin-bottom: 24px;\
+            font-weight: 400;\
+            background: var(--primary-light);\
+            padding: 16px;\
+            border-radius: 16px;\
+        \}\
+\
+        h2 \{\
+            font-size: 18px;\
+            color: var(--dark);\
+            margin: 28px 0 16px 0;\
+            font-weight: 700;\
+            display: flex;\
+            align-items: center;\
+            gap: 8px;\
+        \}\
+\
+        /* Cards modernos */\
+        .card \{\
+            background: var(--white);\
+            border: 1px solid #eee1d7;\
+            border-radius: 16px;\
+            padding: 16px;\
+            margin-bottom: 16px;\
+        \}\
+\
+        .card-title \{\
+            font-size: 15px;\
+            font-weight: 600;\
+            color: var(--dark);\
+            margin-bottom: 8px;\
+            display: flex;\
+            align-items: center;\
+            gap: 6px;\
+        \}\
+\
+        .card p \{\
+            font-size: 13.5px;\
+            color: var(--text);\
+        \}\
+\
+        /* Tags de informa\'e7\'e3o r\'e1pida (Wi-Fi, etc) */\
+        .badge-group \{\
+            display: flex;\
+            flex-direction: column;\
+            gap: 8px;\
+            margin-top: 12px;\
+        \}\
+\
+        .badge \{\
+            background: var(--bg);\
+            padding: 10px 14px;\
+            border-radius: 10px;\
+            font-size: 13px;\
+            font-weight: 600;\
+            color: var(--primary);\
+            border: 1px solid rgba(140, 98, 66, 0.1);\
+        \}\
+\
+        /* Espa\'e7o para as Imagens Reais do Chal\'e9 */\
+        .img-placeholder \{\
+            width: 100%;\
+            height: 220px;\
+            background-position: center;\
+            background-size: cover;\
+            background-repeat: no-repeat;\
+            border-radius: 16px;\
+            margin: 12px 0;\
+            display: flex;\
+            align-items: center;\
+            justify-content: center;\
+            color: white;\
+            font-weight: bold;\
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.4);\
+        \}\
+\
+        /* Grid de Instru\'e7\'f5es */\
+        .step-list \{\
+            list-style: none;\
+            padding-left: 0;\
+        \}\
+\
+        .step-list li \{\
+            font-size: 13px;\
+            position: relative;\
+            padding-left: 22px;\
+            margin-bottom: 8px;\
+        \}\
+\
+        .step-list li::before \{\
+            content: "\uc0\u10003 ";\
+            position: absolute;\
+            left: 0;\
+            color: var(--accent);\
+            font-weight: bold;\
+        \}\
+\
+        /* Alerta de energia */\
+        .alert-card \{\
+            background: #fff5f2;\
+            border: 1px solid #ffdcd3;\
+            border-radius: 16px;\
+            padding: 16px;\
+            margin: 24px 0;\
+        \}\
+        .alert-card strong \{\
+            color: var(--accent);\
+        \}\
+\
+        /* Bot\'e3o Instagram */\
+        .btn-instagram \{\
+            display: flex;\
+            align-items: center;\
+            justify-content: center;\
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);\
+            color: white;\
+            text-decoration: none;\
+            padding: 14px;\
+            border-radius: 14px;\
+            font-weight: 600;\
+            font-size: 15px;\
+            margin-top: 24px;\
+            text-align: center;\
+        \}\
+\
+        .footer-text \{\
+            text-align: center;\
+            font-size: 12px;\
+            color: #aaa;\
+            margin-top: 30px;\
+            padding-bottom: 20px;\
+        \}\
+    </style>\
+</head>\
+<body>\
+\
+    <div class="phone-wrapper">\
+        <!-- CAPA DO APP -->\
+        <div class="hero">\
+            <h1>Chal\'e9 Para\'edso</h1>\
+            <p>O seu ref\'fagio rom\'e2ntico em Ner\'f3polis \uc0\u10024 </p>\
+        </div>\
+\
+        <div class="content">\
+            <!-- BOAS-VINDAS -->\
+            <div class="welcome-text">\
+                Ol\'e1! Seja muito bem-vindo ao nosso para\'edso particular. Preparamos cada detalhe para que sua estadia seja inesquec\'edvel, leve e cheia de romance!\
+            </div>\
+\
+            <!-- SE\'c7\'c3O: CHEGADA -->\
+            <h2>\uc0\u55357 \u56525  Chegada & Conex\'e3o</h2>\
+            \
+            <div class="card">\
+                <div class="card-title">\uc0\u55357 \u56593  Como Entrar</div>\
+                <p>No port\'e3o do Condom\'ednio Vit\'f3ria, localize o <strong>cofre cinza</strong>. Alinhe a senha <strong>0000</strong> e puxe a alavanca. Ali est\'e3o o controle do port\'e3o e as chaves.</p>\
+            </div>\
+\
+            <!-- FOTO 1: Fachada ou Entrada (Mude o nome 'foto-entrada.jpg' se necess\'e1rio) -->\
+            <div class="img-placeholder" style="background-image: url('foto-entrada.jpg');">\
+                Seu Ref\'fagio Te Espera \uc0\u55356 \u57151 \
+            </div>\
+\
+            <div class="card">\
+                <div class="card-title">\uc0\u55357 \u56658  Hor\'e1rios & Localiza\'e7\'e3o</div>\
+                <p>\'95 <strong>Check-in:</strong> A partir das 14h00.<br>\'95 <strong>Dist\'e2ncia:</strong> Apenas 6 km (menos de 10 minutos) do centro de Ner\'f3polis/GO.</p>\
+            </div>\
+\
+            <div class="card" style="background-color: var(--primary-light); border: none;">\
+                <div class="card-title" style="color: var(--primary);">\uc0\u55356 \u57104  Wi-Fi do Chal\'e9</div>\
+                <div class="badge-group">\
+                    <div class="badge">Rede: CHALE PARAISO</div>\
+                    <div class="badge">Senha: chaleparaiso123</div>\
+                </div>\
+            </div>\
+\
+            <!-- SE\'c7\'c3O: EXPERI\'caNCIAS -->\
+            <h2>\uc0\u55358 \u56642  Momentos Especiais</h2>\
+            \
+            <div class="card">\
+                <div class="card-title">\uc0\u55357 \u56486  Jacuzzi Exclusiva</div>\
+                <p style="margin-bottom: 10px;">Para relaxar sob as estrelas:</p>\
+                <ul class="step-list">\
+                    <li>Abra o registro laranja no ch\'e3o ao lado da jacuzzi.</li>\
+                    <li>Ligue o disjuntor na frente da estrutura de madeira.</li>\
+                    <li>Ajuste a temperatura no painel digital esquerdo.</li>\
+                    <li><em>Ao sair, desligue o disjuntor e abra o ralo.</em></li>\
+                </ul>\
+            </div>\
+\
+            <!-- FOTO 2: Jacuzzi (Mude o nome 'foto-jacuzzi.jpg' se necess\'e1rio) -->\
+            <div class="img-placeholder" style="background-image: url('foto-jacuzzi.jpg');">\
+                Relaxamento & Conex\'e3o \uc0\u10084 \u65039 \
+            </div>\
+\
+            <div class="card">\
+                <div class="card-title">\uc0\u55357 \u56613  Fogueira & Luzes</div>\
+                <p>Pegue a lenha no arm\'e1rio preto atr\'e1s do chal\'e9. O varal de luzes pode ser ligado conectando as tomadas no final do deck. Perfeito para abrir um bom vinho!</p>\
+            </div>\
+\
+            <!-- SE\'c7\'c3O: CONFORTO -->\
+            <h2>\uc0\u55357 \u57035 \u65039  Conforto de Luxo</h2>\
+            <div class="card">\
+                <p>\'95 <strong>Quarto:</strong> Cama Queen, Ar-Condicionado 12.000 BTUs e Frigobar.<br>\'95 <strong>Cozinha:</strong> Fog\'e3o, Micro-ondas, Air-Fryer, Cafeteira e lindas ta\'e7as Diamond para brindar.<br>\'95 <strong>Sala:</strong> Sof\'e1 macio + Smart TV com Netflix e YouTube.</p>\
+            </div>\
+\
+            <!-- ALERTA DE ENERGIA RURAL -->\
+            <div class="alert-card">\
+                <p>\uc0\u9888 \u65039  <strong>Aviso Importante:</strong> Por estarmos na \'e1rea rural, a rede n\'e3o suporta o Ar-Condicionado e o aquecedor da Jacuzzi ligados juntos. <strong>Desligue o Ar sempre que sair do quarto</strong> para evitar quedas de energia.</p>\
+            </div>\
+\
+            <!-- SE\'c7\'c3O: CHECK-OUT -->\
+            <h2>\uc0\u55357 \u56593  Checkout & Retorno</h2>\
+            <div class="card">\
+                <div class="card-title">\uc0\u55357 \u56658  At\'e9 \'e0s 11h00</div>\
+                <ul class="step-list">\
+                    <li>Lave as lou\'e7as utilizadas.</li>\
+                    <li>Deixe o lixo no tambor do lado externo.</li>\
+                    <li>Desligue luzes e eletrodom\'e9sticos.</li>\
+                    <li>Guarde a chave de volta no cofre e embaralhe.</li>\
+                </ul>\
+            </div>\
+\
+            <div class="card" style="border: 1px dashed var(--accent); background: #fffaf9;">\
+                <p style="text-align: center; font-size: 14px; color: var(--dark);">\uc0\u55356 \u57217  <strong>Quer voltar com desconto?</strong><br>Fa\'e7a sua pr\'f3xima reserva no checkout e ganhe <strong>5% OFF</strong>. Deixe sua avalia\'e7\'e3o no Airbnb e ganhe mais <strong>+5%</strong>!</p>\
+            </div>\
+\
+            <a href="https://instagram.com/chale.paraiso_" target="_blank" class="btn-instagram">\
+                \uc0\u55357 \u56568  Siga nosso Instagram @chale.paraiso_\
+            </a>\
+\
+            <div class="footer-text">\
+                Feito com carinho para a sua melhor estadia. \uc0\u10024 \
+            </div>\
+        </div>\
+    </div>\
+\
+</body>\
+</html>}
